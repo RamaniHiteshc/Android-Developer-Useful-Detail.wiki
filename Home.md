@@ -2,8 +2,7 @@
 
 
 
-List of Android Tips [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/thanhtoan1196/awesome-android)
-======================
+List of Android Tips 
 A curated list of awesome Android Tips. Feel free to contrubute.
 
 ## Other Awesome List
